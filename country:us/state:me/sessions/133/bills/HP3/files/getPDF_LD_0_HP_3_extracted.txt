@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - LD 0 HP 3
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+STATE OF MAINE
+_____
+In House__________
+ORDERED, the Senate concurring, that Joint Rule 202 is amended by amending the
+headnote to read:
+Rule 202. Cloture for Legislators at the First Regular Session; Limits.
+; and be it further
+ORDERED, the Senate concurring, that Joint Rule 202 is amended by adding at the end a
+new paragraph to read:
+A member of the Senate may file no more than 20 requests prior to cloture and a member
+of the House of Representatives may file no more than 10 requests prior to cloture. A request
+filed in excess of the limits specified in this rule is subject to Joint Rule 205.
+SPONSORED BY: ___________________________________
+(Representative SARGENT, H.)
+TOWN: York
+Page 1 - 133LR0423(01)

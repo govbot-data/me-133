@@ -1,0 +1,159 @@
+Title: 
+Official Title: 
+Source: versions - LD 1 SP 8
+Media Type: application/pdf
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2026
+Legislative Document No. 1
+S.P. 8 In Senate, December 2, 2026
+An Act to Provide Emergency Heating Relief
+(EMERGENCY)
+Reference to the Committee on Appropriations and Financial Affairs suggested and ordered
+printed.
+DAREK M. GRANT
+Secretary of the Senate
+Presented by President DAUGHTRY of Cumberland. (GOVERNOR'S BILL)
+Cosponsored by Speaker FECTEAU of Biddeford and
+Senators: DUSON of Cumberland, HAGGAN of Penobscot, PIERCE of Cumberland,
+STEWART of Aroostook, Representatives: COLLINS of Sidney, FREDETTE of Newport,
+MOONEN of Portland, RANA of Bangor.
+Printed on recycled paper
+
+1 Emergency preamble. Whereas, acts and resolves of the Legislature do not
+2 become effective until 90 days after adjournment unless enacted as emergencies; and
+3 Whereas, over the past 9 months, the price of home heating fuel in Maine has
+4 increased rapidly, rising by approximately 75%; and
+5 Whereas, the statewide average price of heating oil peaked at $6.05 per gallon on
+6 October 26, 2026, while the statewide average price of kerosene reached $7.06 per gallon;
+7 and
+8 Whereas, one year ago, filling a 250-gallon home heating oil tank cost less than $875,
+9 compared to more than $1,500 at the October 2026 peak price of $6.05 per gallon; and
+10 Whereas, electricity rates are influenced by broader energy market prices, and
+11 recently announced standard-offer electricity rates are expected to increase; and
+12 Whereas, electricity plays an increasingly important role in home heating and other
+13 household needs; and
+14 Whereas, in light of the significant and unexpected increase in home heating fuel
+15 costs, anticipated increases in electricity costs and the urgent need to assist low-income and
+16 moderate-income Maine households struggling to afford essential heating and electricity
+17 expenses during the 2026-2027 winter, it is in the public interest to redirect the proceeds of
+18 the December 2, 2026 Regional Greenhouse Gas Initiative auction and funding from the
+19 General Fund to support the Maine State Housing Authority's Home Energy Assistance
+20 Program and the Public Utilities Commission's Low-Income Assistance Program; and
+21 Whereas, this legislation must take effect immediately to ensure that assistance can
+22 be made available to eligible Maine households during the current heating season and
+23 before further financial hardship occurs; and
+24 Whereas, in the judgment of the Legislature, these facts create an emergency within
+25 the meaning of the Constitution of Maine and require the following legislation as
+26 immediately necessary for the preservation of the public peace, health and safety; now,
+27 therefore,
+28 Be it enacted by the People of the State of Maine as follows:
+29 Sec. 1. Transfer of revenue from auction of carbon allowances. No later than
+30 February 1, 2027, the Efficiency Maine Trust shall transfer the revenue it receives from the
+31 December 2, 2026 auction of carbon allowances through the Regional Greenhouse Gas
+32 Initiative as follows:
+33 1. Home Energy Assistance Program. Fifty percent of the revenue to the Maine
+34 State Housing Authority to supplement the budget for the Home Energy Assistance
+35 Program for fiscal year 2026-27, to supplement the Home Energy Assistance Program
+36 benefits or payments from the Energy Crisis Intervention Program; and
+37 2. Low-Income Assistance Program. Fifty percent of the revenue to the Maine State
+38 Housing Authority to supplement the budget for the Low-Income Assistance Program to
+39 help low-income homeowners and renters pay for electricity costs by providing a credit on
+40 their electric bills during the program year ending September 30, 2027. Within 30 days of
+41 the effective date of this Act, the Public Utilities Commission shall direct the additional
+Page 1 - 133LR0460(01)
+
+412 funding to increase the credits that statewide program participants receive on their electric
+423 bills during the program year ending September 30, 2027.
+3 Sec. 2. Transfer from General Fund unappropriated surplus; Maine State
+4 Housing Authority, Housing Authority - State; supplement federal funding.
+5 Notwithstanding any provision of law to the contrary, on or before January 15, 2027, the
+6 State Controller shall transfer $20,000,000 from the unappropriated surplus of the General
+7 Fund to the Maine State Housing Authority, Housing Authority - State, Other Special
+8 Revenue Funds account to supplement federal Low-Income Home Energy Assistance
+9 Program funding.
+10 Sec. 3. Transfer from General Fund unappropriated surplus; Maine State
+11 Housing Authority, Housing Authority - State; additional. Notwithstanding any
+12 provision of law to the contrary, on or before January 15, 2027, the State Controller shall
+13 transfer $10,000,000 from the unappropriated surplus of the General Fund to the Maine
+14 State Housing Authority, Housing Authority - State, Other Special Revenue Funds account
+15 for assistance for households that are not eligible for federal Low-Income Home Energy
+16 Assistance Program benefits or households eligible for federal Low-Income Home Energy
+17 Assistance Program benefits that have already exhausted their energy assistance benefit
+18 and Maine State Housing Authority Energy Crisis Intervention Program amount.
+19 Households may be eligible for up to $500 in emergency funds under this section to avert
+20 an energy crisis.
+21 Sec. 4. Appropriations and allocations. The following appropriations and
+22 allocations are made.
+23 HOUSING AUTHORITY, MAINE STATE
+24 Housing Authority - State 0442
+25 Initiative: Provides a one-time allocation to supplement federal Low-Income Home Energy
+26 Assistance Program funding to help Home Energy Assistance Program recipients receive
+27 a financial benefit similar to last year's, given higher fuel prices.
+28 OTHER SPECIAL REVENUE 2026-27 2027-28 2028-29
+29 FUNDS
+30 All Other $20,000,000 $0 $0
+31 __________ __________ __________
+32 OTHER SPECIAL REVENUE FUNDS $20,000,000 $0 $0
+33 TOTAL
+3248 Housing Authority - State 0442
+35 Initiative: Provides a one-time allocation for home energy assistance to households
+36 ineligible for Home Energy Assistance Program benefits and to households that have
+37 exhausted their home energy assistance benefits through the Home Energy Assistance
+38 Program and Energy Crisis Intervention Program.
+39 OTHER SPECIAL REVENUE 2026-27 2027-28 2028-29
+40 FUNDS
+41 All Other $10,000,000 $0 $0
+42 __________ __________ __________
+Page 2 - 133LR0460(01)
+
+1 OTHER SPECIAL REVENUE FUNDS $10,000,000 $0 $0
+2 TOTAL
+31 Housing Authority - State 0442
+4 Initiative: Provides one-time funding to supplement home energy assistance benefits for
+5 participants in the Home Energy Assistance Program, including the Energy Crisis
+6 Intervention Program.
+7 OTHER SPECIAL REVENUE 2026-27 2027-28 2028-29
+8 FUNDS
+9 All Other $3,250,000 $0 $0
+10 __________ __________ __________
+11 OTHER SPECIAL REVENUE FUNDS $3,250,000 $0 $0
+12 TOTAL
+137 Housing Authority - State 0442
+14 Initiative: Provides one-time funding for home energy assistance to participants in the Low-
+15 Income Assistance Program.
+16 OTHER SPECIAL REVENUE 2026-27 2027-28 2028-29
+17 FUNDS
+18 All Other $3,250,000 $0 $0
+19 __________ __________ __________
+20 OTHER SPECIAL REVENUE FUNDS $3,250,000 $0 $0
+21 TOTAL
+2126
+23 HOUSING AUTHORITY, MAINE
+24 STATE
+25 DEPARTMENT TOTALS 2026-27 2027-28 2028-29
+26
+27 OTHER SPECIAL REVENUE $36,500,000 $0 $0
+28 FUNDS
+29 __________ __________ __________
+30 DEPARTMENT TOTAL - ALL $36,500,000 $0 $0
+31 FUNDS
+3223 Emergency clause. In view of the emergency cited in the preamble, this legislation
+3234 takes effect when approved.
+34 SUMMARY
+3355 This bill requires the Efficiency Maine Trust to transfer the revenue it receives from
+3366 the December 2026 auction of carbon allowances through the Regional Greenhouse Gas
+3377 Initiative to the Maine State Housing Authority to supplement the Maine State Housing
+3388 Authority's Home Energy Assistance Program and the Low-Income Assistance Program.
+3399 The bill transfers $20,000,000 of unappropriated surplus from the General Fund to the
+4400 Maine State Housing Authority to fund the Home Energy Assistance Program. The bill also
+4411 transfers $10,000,000 of unappropriated surplus from the General Fund to the Maine State
+4422 Housing Authority to provide one-time funding for heating assistance for households
+Page 3 - 133LR0460(01)
+
+413 ineligible for Home Energy Assistance Program benefits or Home Energy Assistance
+424 Program households that have already exhausted their fuel assistance benefit and Energy
+435 Crisis Intervention Program amount.
+Page 4 - 133LR0460(01)
