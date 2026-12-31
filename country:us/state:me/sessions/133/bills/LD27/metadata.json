@@ -72,5 +72,9 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:me"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-12-31T12:36:15.391527Z",
+    "text_extraction_from_logs_update": "",
+    "text_extraction_from_content_update": ""
+  }
 }
