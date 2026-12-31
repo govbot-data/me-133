@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - LD 29 HP 22
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 29
+H.P. 22 House of Representatives, January 5, 2027
+An Act to Increase the Number of Continuous Glucose Monitor
+Sensors Reimbursed Through MaineCare to 5 per Month
+Reference to the Committee on Health and Human Services suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative MILLIKEN of Blue Hill.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 22 MRSA §3174-QQQ is enacted to read:
+3 §3174-QQQ. Reimbursement for continuous glucose monitor sensors
+4 1. Definitions. As used in this section, the following terms have the following
+5 meanings.
+6 A. "Continuous glucose monitor" means a medical device used to provide real-time,
+7 continuous measurement of the wearer's glucose levels in the interstitial fluid.
+8 B. "Continuous glucose monitor sensor" means the component of a continuous glucose
+9 monitor that is placed under the skin and that directly measures the concentration of
+10 glucose in the interstitial fluid.
+11 2. Reimbursement. By January 1, 2028, the department shall provide for
+12 reimbursement under the MaineCare program of no fewer than 5 continuous glucose
+13 monitor sensors per month for MaineCare members who meet the department's criteria for
+14 a continuous glucose monitor.
+15 3. Rulemaking. The department may adopt rules to implement this section. Rules
+16 adopted pursuant to this subsection are routine technical rules as defined by Title 5, chapter
+17 375, subchapter 2‑A.
+18 SUMMARY
+1199 This bill requires the Department of Health and Human Services to provide
+2200 reimbursement under the MaineCare program for MaineCare members eligible for
+2211 continuous glucose monitors to receive no fewer than 5 continuous glucose monitor sensors
+2222 per month.
+Page 1 - 133LR0286(01)

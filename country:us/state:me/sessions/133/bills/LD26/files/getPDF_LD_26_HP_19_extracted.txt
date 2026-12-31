@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - LD 26 HP 19
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 26
+H.P. 19 House of Representatives, January 5, 2027
+An Act Regarding the Retirement Age for Certain Teachers
+Reference to the Committee on Labor suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative BOYER of Cape Elizabeth.
+Cosponsored by Senator INGWERSEN of York and
+Representatives: MCCABE of Lewiston, MITCHELL of Cumberland.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 5 MRSA §17851, sub-§1-F is enacted to read:
+3 1-F. Teacher in service at retirement; fewer than 5 years creditable service on
+4 July 1, 2011. Notwithstanding subsection 1-E or any other provision of law to the contrary,
+5 a teacher who on July 1, 2011 had neither 5 years of creditable service nor had reached 62
+6 years of age with one year of creditable service immediately before July 1, 2011 who is in
+7 service at retirement qualifies for a service retirement benefit if the member retires upon or
+8 after reaching 62 years of age.
+9 The creditable service and age requirements of this subsection may not be increased for a
+10 teacher who:
+11 A. Has been in service for a minimum of one year immediately before retirement or
+12 has at least 5 years of creditable service, which, for the purpose of determining
+13 completion of the 5-year requirement, may include creditable service as a member of
+14 the Legislative Retirement Program under Title 3, section 701, subsection 8; or
+15 B. Meets the applicability requirements of subsection 3-A.
+16 Sec. 2. 5 MRSA §17851, sub-§2-F is enacted to read:
+17 2-F. Teacher not in service at retirement; fewer than 5 years creditable service
+18 on July 1, 2011. Notwithstanding subsection 2-E or any other provision of law to the
+19 contrary, a teacher who on July 1, 2011 did not have 5 years of creditable service and who
+20 is not in service at retirement qualifies for a service retirement benefit if the member retires
+21 upon or after reaching 62 years of age.
+22 The creditable service and age requirements of this subsection may not be increased for a
+23 teacher who:
+24 A. Has at least 5 years of creditable service, which, for the purpose of determining
+25 completion of the 5-year requirement, may include creditable service as a member of
+26 the Legislative Retirement Program under Title 3, section 701, subsection 8; or
+27 B. Meets the applicability requirements of subsection 3-A.
+28 Sec. 3. 5 MRSA §17852, sub-§3-C is enacted to read:
+29 3-C. Certain teachers. Notwithstanding any provision of law to the contrary, the
+30 amount of the service retirement benefit for teachers qualified under section 17851,
+31 subsections 1-F and 2-F is computed in accordance with subsection 1.
+32 SUMMARY
+3333 This bill amends the laws governing the Maine Public Employees Retirement System
+3344 to allow a teacher to retire at age 62 without facing a reduction in benefit if the teacher on
+3355 July 1, 2011 had less than 5 years of creditable service, regardless of whether the teacher
+3366 was in service at the time of retirement.
+Page 1 - 133LR0135(01)

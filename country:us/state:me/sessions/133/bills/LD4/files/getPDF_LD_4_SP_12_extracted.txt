@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - LD 4 SP 12
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 4
+S.P. 12 In Senate, January 5, 2027
+An Act to Expand Pharmacists' Treatment Authority
+Reference to the Committee on Health Coverage, Insurance and Financial Services
+suggested and ordered printed.
+DAREK M. GRANT
+Secretary of the Senate
+Presented by Senator BAILEY of York.
+Cosponsored by Representative MATHIESON of Kittery and
+Senators: BOSWORTH of Oxford, President DAUGHTRY of Cumberland, HEATH of
+Kennebec, RENY of Lincoln, Representatives: FLYNN of Albion, KELLY of Old Orchard
+Beach, TILBURG of Buxton.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 32 MRSA c. 117, sub-c. 12-B is enacted to read:
+3 SUBCHAPTER 12-B
+4 OTHER PATIENT CARE SERVICES
+5 §13827. Other patient care services
+6 A pharmacist may, under a collaborative practice agreement with a written protocol
+7 approved by a practitioner, provide patient care services.
+8 A pharmacist may independently provide patient care services for:
+9 1. General health and wellness. General health and wellness;
+10 2. Disease prevention. Disease prevention; or
+11 3. Condition. A condition that:
+12 A. Is minor and generally self-limiting;
+13 B. Has a test that is used to guide diagnosis or clinical decision-making and the test is
+14 waived under 42 United States Code, Section 263a; or
+15 C. Falls under a statewide standing order from the chief medical officer of the Maine
+16 Center for Disease Control and Prevention.
+17 This section does not authorize a pharmacist to prescribe a prescription drug that the
+18 pharmacist is not otherwise authorized to prescribe.
+19 As used in this section, unless the context otherwise indicates, "patient care services"
+20 means medical care services provided in exchange for compensation and intended to
+21 achieve outcomes related to the cure or prevention of a disease, elimination or reduction of
+22 a patient's symptoms or the arresting or slowing of a disease process.
+23 SUMMARY
+2244 This bill allows a pharmacist, under a collaborative practice agreement with a written
+2255 protocol approved by a practitioner, to provide certain patient care services and also allows
+2266 a pharmacist to provide a subset of those patient care services independently of a
+2277 collaborative practice agreement.
+Page 1 - 133LR0093(01)

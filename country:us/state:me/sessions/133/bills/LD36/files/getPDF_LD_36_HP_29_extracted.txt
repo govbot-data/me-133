@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - LD 36 HP 29
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 36
+H.P. 29 House of Representatives, January 5, 2027
+An Act Regarding Compensation Pursuant to the Maine Workers'
+Compensation Act of 1992 in the Event of a Work-related Fatality
+Reported by Representative BECK of South Portland for the Workers' Compensation
+Board pursuant to the Maine Revised Statutes, Title 39-A, section 152, subsection 11.
+Reference to the Committee on Labor suggested and ordered printed pursuant to Joint Rule
+218.
+ROBERT B. HUNT
+Clerk
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 39-A MRSA §216, as enacted by PL 1991, c. 885, Pt. A, §8 and affected by
+3 §§9 to 11, is repealed and the following enacted in its place:
+4 §216. Burial expenses; incidental compensation
+5 1. Death of employee; date of injury prior to January 1, 2028. If an employee's
+6 date of injury is prior to January 1, 2028 and if the employee dies as a result of the injury,
+7 the employer shall pay, in addition to any compensation and medical benefits provided for
+8 in this Act, the reasonable expenses of burial, not to exceed $4,000, and an additional
+9 payment of $3,000 as incidental compensation. Burial expense reimbursement must be
+10 paid to the person who has paid or who is responsible for paying the employee's burial
+11 expenses. The incidental compensation must be paid to the employee's estate.
+12 2. Death of employee; date of injury on or after January 1, 2028. If an employee's
+13 date of injury is on or after January 1, 2028 and if the employee dies as a result of the injury,
+14 the employer shall pay, in addition to any compensation and medical benefits provided for
+15 in this Act, the reasonable expenses of burial, not to exceed $15,000, and an additional
+16 payment of $10,000 as incidental compensation. Burial expense reimbursement must be
+17 paid to the person who has paid or who is responsible for paying the employee's burial
+18 expenses. The incidental compensation must be paid to the employee's estate.
+19 SUMMARY
+2200 This bill amends the Maine Workers' Compensation Act of 1992 to increase the amount
+2211 that an employer must pay for burial expenses and incidental compensation for an
+2222 employee who died as the result of a work injury. Under current law, the employer must
+2233 pay up to $4,000 for burial expenses and $3,000 for incidental compensation. The bill
+2244 maintains this requirement for dates of injury prior to January 1, 2028, but increases the
+2255 amount that must be paid for dates of injury on or after January 1, 2028 to an amount not
+2266 to exceed $15,000 for burial expenses and $10,000 for incidental compensation.
+Page 1 - 133LR0426(01)

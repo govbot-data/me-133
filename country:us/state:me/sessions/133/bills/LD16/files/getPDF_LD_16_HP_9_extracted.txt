@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - LD 16 HP 9
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 16
+H.P. 9 House of Representatives, January 5, 2027
+An Act to Promote Homeownership Opportunities for Tenants
+Reference to the Committee on Judiciary suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative GOLEK of Harpswell.
+Cosponsored by Representatives: LOOKNER of Portland, RANA of Bangor, Senator:
+BAILEY of York.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 10 MRSA c. 955 is enacted to read:
+3 CHAPTER 955
+4 HOMEOWNERSHIP OPPORTUNITIES FOR TENANTS
+5 §9100-J. Definitions
+6 As used in this chapter, unless the context otherwise indicates, the following terms
+7 have the following meanings.
+8 1. Rental property. "Rental property" means any residential structure containing one
+9 or more dwelling units that are leased to tenants.
+10 2. Tenant. "Tenant" means any person who rents a dwelling unit in a rental property,
+11 including through a lease agreement or tenancy-at-will arrangement.
+12 §9100-K. Restrictions on sale when rental property is sold
+13 1. Notice required. The owner of a rental property shall give notice of the intent to
+14 sell the rental property to each tenant in the rental property and to the Maine State Housing
+15 Authority. The owner of the rental property may not make a final unconditional acceptance
+16 of an offer for the sale of the rental property earlier than the 60th day after the date the
+17 notice was mailed as required by this subsection. The notice must include:
+18 A. A statement that a group of tenants or a tenants' association of the rental property
+19 may make an offer to purchase the rental property within 60 days of the mailing date
+20 of the notice; and
+21 B. Either:
+22 (1) The price, terms and conditions for which the owner of the rental property
+23 intends to sell the rental property; or
+24 (2) The price, terms and conditions of any acceptable offer the owner of the rental
+25 property has received for the rental property, including a signed copy of the written
+26 offer that contains a description of the property. The owner may redact the name,
+27 address, contact information and other identifying information of the party making
+28 the offer.
+29 The notice must be mailed by certified mail, return receipt requested, to each tenant at the
+30 tenant's home address and to the Maine State Housing Authority.
+31 2. Group of tenants or tenants' association. The owner of a rental property shall
+32 consider any offer received before the 60th day after the date the notice was mailed as
+33 required by subsection 1 from a group of tenants or a tenants' association, as long as the
+34 tenants of at least 51% of the dwelling units in the rental property sign a petition or
+35 otherwise indicate in writing that they support making the offer. The owner of the rental
+36 property shall negotiate in good faith with the group of tenants or the tenants' association
+37 concerning a purchase pursuant to an offer made under this subsection. For the purposes
+38 of this subsection, negotiating in good faith does not require the owner of a rental property
+39 to accept an offer to purchase made by a group of tenants or the tenants' association. An
+Page 1 - 133LR0044(01)
+
+410 offer made by the group of tenants or the tenants' association must include a purchase and
+421 sale agreement. A group of tenants or a tenants' association may not be required to pay a
+432 nonrefundable deposit at the time of execution of a purchase and sale agreement as a
+443 condition of acceptance. If the owner of the rental property accepts the offer of the group
+454 of tenants or the tenants' association, the group of tenants or the tenants' association must
+465 obtain appropriate financing before the 90th day after the execution date of the purchase
+476 and sale agreement.
+8 3. Applicability. This section does not apply to:
+9 A. A sale after foreclosure by a bank, mortgage company or other mortgagee at a
+10 foreclosure sale or a sale after purchase at a foreclosure sale;
+11 B. A sale or transfer to a family member of the owner of the rental property or to a
+12 trust, the beneficiaries of which are family members of the owner of the rental property.
+13 For purposes of this paragraph, "family member" means a person identified in Title
+14 18‑C, section 2‑102 as eligible for intestate share;
+15 C. A sale or transfer by a partnership to one or more of its partners;
+16 D. A conveyance of an interest in the rental property incidental to the financing of the
+17 rental property;
+18 E. A sale or transfer between owners of the rental property who are joint tenants or
+19 tenants in common;
+20 F. A sale pursuant to the exercise of the power of eminent domain; or
+21 G. A transfer that is by gift, devise, judicial decree or operation of law.
+22 The requirements of this subsection apply separately to each substantially different offer to
+23 sell or purchase a rental property.
+24 4. Affidavit of compliance. A rental property owner may record in the registry of
+25 deeds of the county or district in which the rental property is located an affidavit in which
+26 the rental property owner certifies that:
+27 A. The rental property owner has complied with the requirements of this section; or
+28 B. The sale of the rental property is exempted from the requirements of this section
+29 pursuant to subsection 3.
+30 The rental property owner may send a copy of the affidavit to the Maine State Housing
+31 Authority.
+32 A party acquiring an interest in a rental property, a title insurance company and an attorney
+33 preparing, furnishing or examining evidence of title of the rental property may rely on the
+34 truth and accuracy of the statements appearing in an affidavit filed under this subsection
+35 and are under no obligation to inquire further as to any matter or fact relating to the rental
+36 property owner's compliance with the provisions of this section. This subsection must be
+37 liberally construed in order that all persons may rely on the record title to a rental property.
+38 5. Enforcement. A tenant, group of tenants or a tenants' association aggrieved by a
+39 violation of this section may bring an action in Superior Court against the violator for
+40 injunctive relief, damages and attorney's fees. A violation of any of the provisions of this
+41 chapter is considered prima facie evidence of an unfair or deceptive trade practice under
+42 Title 5, chapter 10.
+Page 2 - 133LR0044(01)
+
+1 6. Supplemental notice and use restrictions. This section does not prohibit the
+2 owner of a rental property from providing notice or establishing use restrictions in addition
+3 to those required under this section.
+4 SUMMARY
+55 This bill gives a group of tenants or a tenants' association the right of first refusal to
+66 purchase a rental property that the owner of the rental property intends to sell.
+Page 3 - 133LR0044(01)

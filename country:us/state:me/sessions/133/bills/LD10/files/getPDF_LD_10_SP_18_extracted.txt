@@ -1,0 +1,186 @@
+Title: 
+Official Title: 
+Source: versions - LD 10 SP 18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 10
+S.P. 18 In Senate, January 5, 2027
+An Act to Change the Entrance Age Provisions for Student
+Enrollment in Kindergarten and Preschool
+Reference to the Committee on Education and Cultural Affairs suggested and ordered
+printed.
+DAREK M. GRANT
+Secretary of the Senate
+Presented by Senator INGWERSEN of York.
+Cosponsored by Representative MURPHY of Scarborough and
+Senators: BOSWORTH of Oxford, President DAUGHTRY of Cumberland, PIERCE of
+Cumberland, Representatives: EASTON of Waterford, RANA of Bangor.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 20-A MRSA §3251, sub-§1, as enacted by PL 2025, c. 437, §1, is amended
+3 to read:
+4 1. Eligibility to enroll; school year. A person meeting the minimum age requirements
+5 of subsection 2, subsection 2-A or section 7001, subsection 1‑B, paragraph B and who has
+6 not reached 20 years of age before the start of the school year may enroll as a full-time
+7 student or, with the permission of the commissioner, as a part-time student in the
+8 elementary school or secondary school where the student is assigned in the unorganized
+9 territory. The school year, for the purpose of this subsection, is defined as starting on July
+10 1st and ending on the following June 30th.
+11 Sec. 2. 20-A MRSA §3251, sub-§2, as enacted by PL 2025, c. 437, §1, is amended
+12 to read:
+13 2. Minimum ages through 2027-2028 school year. The following are minimum ages
+14 necessary for student enrollment in elementary schools in the unorganized territory through
+15 the 2027-2028 school year.
+16 A. A person who will be at least 5 years of age on October 15th of the school year may
+17 enroll in school.
+18 B. A person who will be at least 4 years of age on October 15th of the school year may
+19 enroll in a public preschool program prior to kindergarten if it is offered.
+20 Sec. 3. 20-A MRSA §3251, sub-§2-A is enacted to read:
+21 2-A. Minimum ages beginning in 2028-2029 school year. The following are
+22 minimum ages necessary for student enrollment in elementary schools in the unorganized
+23 territory beginning in the 2028-2029 school year. The department may establish
+24 parameters for enrollment of a person that does not meet the requirements of this
+25 subsection.
+26 A. In the 2028-2029 school year, a person who will be at least 5 years of age on
+27 October 1st of the school year may enroll in school.
+28 B. In the 2029-2030 school year, a person who will be at least 5 years of age on
+29 September 1st of the school year may enroll in school.
+30 C. In the 2030-2031 school year and in each school year thereafter, a person who will
+31 be at least 5 years of age on August 1st of the school year may enroll in school.
+32 D. In the 2028-2029 school year, a person who will be at least 4 years of age on
+33 October 1st of the school year may enroll in a public preschool program prior to
+34 kindergarten if it is offered.
+35 E. In the 2029-2030 school year, a person who will be at least 4 years of age on
+36 September 1st of the school year may enroll in a public preschool program prior to
+37 kindergarten if it is offered.
+38 F. In the 2030-2031 school year and in each school year thereafter, a person who will
+39 be at least 4 years of age on August 1st of the school year may enroll in a public
+40 preschool program prior to kindergarten if it is offered.
+41 Sec. 4. 20-A MRSA §3251, sub-§2-B is enacted to read:
+Page 1 - 133LR0184(01)
+
+1 2-B. Exception. Notwithstanding subsection 2-A, a person enrolled in a public
+2 preschool program on the effective date of this subsection who meets the minimum age
+3 requirement described in subsection 2, paragraph B may advance to kindergarten upon
+4 completion of the public preschool program.
+5 Sec. 5. 20-A MRSA §4252, sub-§4, as amended by PL 2025, c. 633, §4, is further
+6 amended to read:
+7 4. Programs for children 3 years of age, 4 years of age and 5 years of age.
+8 Encourage the development of public preschool programs or 2-year kindergartens in
+9 conformity with section 5201, subsection 2, paragraph paragraphs C, D and E and section
+10 5201, subsection 2-A, paragraphs A through J and other appropriate programs to address
+11 the needs of children 3 years of age, 4 years of age and 5 years of age;
+12 Sec. 6. 20-A MRSA §5201, sub-§1, as amended by PL 2025, c. 650, Pt. II, §1, is
+13 further amended to read:
+14 1. Eligibility to enroll; school year. A person meeting the minimum age requirements
+15 of subsection 2, subsection 2-A or section 7001, subsection 1‑B, paragraph B, and who has
+16 not reached 22 years of age before the start of the school year may enroll as a full-time or,
+17 with the consent of the school board, as a part-time student, in the public elementary and
+18 secondary schools where the student resides as described in section 5202. The school year,
+19 for the purpose of this subsection, is defined as starting on July 1st and ending on the
+20 following June 30th.
+21 Sec. 7. 20-A MRSA §5201, sub-§2, as amended by PL 2025, c. 633, §§12 to 14,
+22 is further amended to read:
+23 2. Minimum ages through 2027-2028 school year. The following are minimum ages
+24 necessary for student enrollment in a school administrative unit through the 2027-2028
+25 school year.
+26 B. A person who will be at least 5 years old on October 15th of the school year may
+27 enroll in school.
+28 C. A person who will be at least 4 years of age on October 15th of the school year may
+29 enroll in a public preschool program prior to kindergarten if it is available.
+30 D. A person who will be at least 3 years of age on October 15th of the school year and
+31 is not identified as a child with a disability pursuant to section 7001, subsection 1‑B,
+32 may enroll in a public preschool program if it is available and the program provides
+33 instruction to children who are 3 years of age and have not been identified as a child
+34 with a disability pursuant to section 7001, subsection 1‑B.
+35 E. A person who is at least 3 years of age and is identified as a child with a disability
+36 pursuant to section 7001, subsection 1‑B may enroll in an available public preschool
+37 program at any time prior to enrolling in kindergarten.
+38 Sec. 8. 20-A MRSA §5201, sub-§2-A is enacted to read:
+39 2-A. Minimum ages beginning in 2028-2029 school year. The following are
+40 minimum ages necessary for student enrollment in a school administrative unit beginning
+41 in the 2028-2029 school year. A school administrative unit may establish parameters for
+42 enrollment of a person that does not meet the requirements of this subsection.
+Page 2 - 133LR0184(01)
+
+1 A. In the 2028-2029 school year, a person who will be at least 5 years of age on
+2 October 1st of the school year may enroll in school.
+3 B. In the 2029-2030 school year, a person who will be at least 5 years of age on
+4 September 1st of the school year may enroll in school.
+5 C. In the 2030-2031 school year and in each school year thereafter, a person who will
+6 be at least 5 years of age on August 1st of the school year may enroll in school.
+7 D. In the 2028-2029 school year, a person who will be at least 4 years of age on
+8 October 1st of the school year may enroll in a public preschool program prior to
+9 kindergarten if it is offered.
+10 E. In the 2029-2030 school year, a person who will be at least 4 years of age on
+11 September 1st of the school year may enroll in a public preschool program prior to
+12 kindergarten if it is offered.
+13 F. In the 2030-2031 school year and in each school year thereafter, a person who will
+14 be at least 4 years of age on August 1st of the school year may enroll in a public
+15 preschool program prior to kindergarten if it is offered.
+16 G. In the 2028-2029 school year, a person who will be at least 3 years of age on
+17 October 1st of the school year and is not identified as a child with a disability pursuant
+18 to section 7001, subsection 1-B may enroll in a public preschool program if it is
+19 available and the program provides instruction to children who are 3 years of age and
+20 have not been identified as a child with a disability pursuant to section 7001, subsection
+21 1-B.
+22 H. In the 2029-2030 school year, a person who will be at least 3 years of age on
+23 September 1st of the school year and is not identified as a child with a disability
+24 pursuant to section 7001, subsection 1-B may enroll in a public preschool program if
+25 it is available and the program provides instruction to children who are 3 years of age
+26 and have not been identified as a child with a disability pursuant to section 7001,
+27 subsection 1-B.
+28 I. In the 2030-2031 school year and in each school year thereafter, a person who will
+29 be at least 3 years of age on August 1st of the school year and is not identified as a
+30 child with a disability pursuant to section 7001, subsection 1-B may enroll in a public
+31 preschool program if it is available and the program provides instruction to children
+32 who are 3 years of age and have not been identified as a child with a disability pursuant
+33 to section 7001, subsection 1-B.
+34 J. A person who is at least 3 years of age and is identified as a child with a disability
+35 pursuant to section 7001, subsection 1-B may enroll in an available public preschool
+36 program at any time prior to enrolling in kindergarten.
+37 Sec. 9. 20-A MRSA §5201, sub-§2-B is enacted to read:
+38 2-B. Exception. Notwithstanding subsection 2-A, a person enrolled in a public
+39 preschool program on the effective date of this subsection who meets the minimum age
+40 requirement described in subsection 2, paragraph C may advance to kindergarten upon
+41 completion of the public preschool program.
+42 Sec. 10. 20-A MRSA §15672, sub-§14-A, as enacted by PL 2017, c. 284, Pt. C,
+43 §26, is amended to read:
+Page 3 - 133LR0184(01)
+
+1 14-A. Kindergarten. "Kindergarten" means kindergarten or a prekindergarten early
+2 education program for students who are at least 4 years of age on October 15th of the school
+3 year meet the minimum age requirements described in section 5201, subsection 2 or 2-A,
+4 whichever is applicable.
+5 Sec. 11. 20-A MRSA §15672, sub-§16, as amended by PL 2005, c. 2, Pt. D, §36
+6 and affected by §§72 and 74 and c. 12, Pt. WW, §18, is further amended to read:
+7 16. Kindergarten to grade 2 student. "Kindergarten to grade 2 student" means a
+8 student in any grade from prekindergarten to grade 2 who is at least 4 years old on October
+9 15th of the school year meets the minimum age requirements described in section 5201,
+10 subsection 2 or 2-A, whichever is applicable.
+11 Sec. 12. Notice requirement. The Department of Education shall publish the
+12 minimum age requirements for school enrollment described in this Act on the department's
+13 publicly accessible website and notify school administrative units of the changes to
+14 minimum age requirements by June 1st in 2028, 2029 and 2030.
+15 SUMMARY
+1166 This bill changes the minimum age requirements for enrollment in kindergarten and
+1177 public preschool programs over the course of 3 school years. The bill provides that a person
+1188 must be at least 5 years of age by October 1st in the 2028-2029 school year, by September
+1199 1st in the 2029-2030 school year and by August 1st in the 2030-2031 school year to enroll
+2200 in kindergarten. The bill also provides that a person must be 3 or 4 years of age by October
+2211 1st in the 2028-2029 school year, by September 1st in the 2029-2030 school year and by
+2222 August 1st in the 2030-2031 school year to enroll in a public preschool program. The bill
+2233 allows students currently enrolled in a public preschool program to advance to kindergarten
+2244 upon completion of the public preschool program. The bill requires the Department of
+2255 Education to provide notice to school administrative units of the changes to minimum age
+2266 requirements and to publish the minimum age requirements on the department's publicly
+2277 accessible website.
+Page 4 - 133LR0184(01)

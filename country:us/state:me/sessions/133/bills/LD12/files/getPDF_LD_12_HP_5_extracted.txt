@@ -1,0 +1,71 @@
+Title: 
+Official Title: 
+Source: versions - LD 12 HP 5
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 12
+H.P. 5 House of Representatives, January 5, 2027
+An Act to Require Reimbursement When a Municipality Hires
+Emergency Medical Services Personnel Whose Training Costs Were
+Incurred by Another Municipality
+Reference to the Committee on Governance and Elections suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative MCINTYRE of Lowell.
+Cosponsored by Representative: GIFFORD of Lincoln, Senators: MATLACK of Knox,
+PERKINS of Piscataquis.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 30-A MRSA §3173 is enacted to read:
+3 §3173. Sharing of training costs
+4 1. Definitions. As used in this section, unless the context otherwise indicates, the
+5 following terms have the following meanings.
+6 A. "First responder" means a person who provides emergency medical services.
+7 B. "Training" means training related to responding to or managing public safety
+8 emergencies, including, but not limited to, medical emergencies.
+9 C. "Training costs" means any costs incurred by a municipality for training a first
+10 responder.
+11 2. Reimbursement for training costs. Whenever a municipality has incurred training
+12 costs related to a full-time first responder and that first responder is subsequently hired by
+13 another municipality within 5 years of the first municipality's initial incurrence of any
+14 training costs, the 2nd municipality shall reimburse the first municipality according to the
+15 following formula, unless a mutual agreement is reached.
+16 A. If the first responder is hired by the 2nd municipality during the first year after the
+17 first municipality's initial incurrence of any training costs, the 2nd municipality shall
+18 reimburse the first municipality 100% of the training costs.
+19 B. If the first responder is hired by the 2nd municipality during the 2nd year after the
+20 first municipality's initial incurrence of any training costs, the 2nd municipality shall
+21 reimburse the first municipality 80% of the training costs.
+22 C. If the first responder is hired by the 2nd municipality during the 3rd year after the
+23 first municipality's initial incurrence of any training costs, the 2nd municipality shall
+24 reimburse the first municipality 60% of the training costs.
+25 D. If the first responder is hired by the 2nd municipality during the 4th year after the
+26 first municipality's initial incurrence of any training costs, the 2nd municipality shall
+27 reimburse the first municipality 40% of the training costs.
+28 E. If the first responder is hired by the 2nd municipality during the 5th year after the
+29 first municipality's initial incurrence of any training costs, the 2nd municipality shall
+30 reimburse the first municipality 20% of the training costs.
+31 If the first responder is hired by the 2nd municipality 5 or more years after the first
+32 municipality's initial incurrence of any training costs, the 2nd municipality is not obligated
+33 to reimburse the first municipality for the training costs.
+34 If the first responder is subsequently hired by an additional municipality within 5 years of
+35 the first municipality's initial incurrence of any training costs, that municipality is liable to
+36 the municipality immediately preceding it for the training costs paid by that municipality
+37 under this subsection. The extent of financial liability must be determined according to the
+38 formula established in this subsection.
+Page 1 - 133LR0478(01)
+
+1 SUMMARY
+22 This bill establishes a formula to reimburse municipalities for training costs for training
+33 full-time first responders who provide emergency medical services if the first responder is
+44 hired by another municipality within 5 years of the first municipality's initial incurrence of
+55 training costs.
+Page 2 - 133LR0478(01)

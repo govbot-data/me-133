@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - LD 21 HP 14
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 21
+H.P. 14 House of Representatives, January 5, 2027
+An Act to Provide Voter Registration to Applicants for Hunting and
+Fishing Licenses
+Reference to the Committee on Governance and Elections suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative GUERIN of Glenburn.
+Cosponsored by Representatives: CRAFTS of Lisbon, MOONEN of Portland.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 12 MRSA §10760 is enacted to read:
+3 §10760. Voter registration
+4 Notwithstanding Title 21-A, section 234, when issuing to an individual a written
+5 license or permit to hunt a wild animal or wild bird or to fish and the individual opts to
+6 register to vote, the commissioner or the commissioner's agent shall record the
+7 documentation provided by the individual that provides proof of voter eligibility and create
+8 a pending voter registration record for that individual in accordance with Title 21-A,
+9 sections 232 and 233.
+10 Sec. 2. 21-A MRSA §231, sub-§4, as enacted by PL 2019, c. 409, §6 and affected
+11 by §9, is amended to read:
+12 4. Source agency. "Source agency" means the bureau and a state agency or
+13 department or other entity designated as a source agency pursuant to section 233,
+14 subsection 1 that, as part of the normal course of business of that entity, collects documents
+15 that contain personal identification information that provides proof of voter eligibility.
+16 "Source agency" includes the Department of Inland Fisheries and Wildlife.
+17 SUMMARY
+1188 This bill makes the Department of Inland Fisheries and Wildlife a source agency under
+1199 the laws providing for automatic voter registration. It directs the Commissioner of Inland
+2200 Fisheries and Wildlife or the commissioner's agent, when issuing a written license or permit
+2211 to hunt or fish and the applicant opts to register to vote, to record the documentation
+2222 provided by the individual applying for the license or permit that provides proof of voter
+2233 eligibility and to create a pending voter registration record for that individual.
+Page 1 - 133LR0279(01)

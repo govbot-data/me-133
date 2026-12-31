@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - LD 32 HP 25
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 32
+H.P. 25 House of Representatives, January 5, 2027
+An Act to Address the Long-term Sustainability of the Maine
+Guaranteed Access Reinsurance Association
+Reference to the Committee on Health Coverage, Insurance and Financial Services
+suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative MATHIESON of Kittery.
+Cosponsored by Senator BAILEY of York.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 24-A MRSA §3955, sub-§4, as enacted by PL 2011, c. 90, Pt. B, §8, is
+3 amended to read:
+4 4. Review for solvency. An annual review of the association for solvency must be
+5 performed by an independent certified public accountant using generally accepted
+6 accounting principles. The association shall submit the annual review to the superintendent
+7 and to the joint standing committee of the Legislature having jurisdiction over health
+8 insurance matters as part of the annual report required to be submitted in subsection 5. If
+9 the superintendent determines that the funds of the association are insufficient to support
+10 the need for reinsurance, the superintendent may order the association to increase its
+11 assessments. If the superintendent determines that the funds of the association are
+12 insufficient, the superintendent may order the association to charge additional assessments
+13 and shall notify the joint standing committee of the Legislature having jurisdiction over
+14 health insurance matters.
+15 Sec. 2. 24-A MRSA §3955, sub-§5, as enacted by PL 2011, c. 90, Pt. B, §8, is
+16 amended to read:
+17 5. Annual report. The association shall report annually to the joint standing
+18 committee of the Legislature having jurisdiction over health insurance matters by March
+19 15th. The report must include information on the financial solvency of the association and,
+20 the administrative expenses of the association and, beginning March 15, 2028 and annually
+21 thereafter, the recommendations of the board related to whether to continue, modify or
+22 eliminate the assessment authorized under section 3957, subsection 2 or whether additional
+23 statutory or structural changes are necessary to support the need for reinsurance. The joint
+24 standing committee of the Legislature having jurisdiction over health insurance matters
+25 shall conduct an evaluation of the recommendations made by the board pursuant to this
+26 subsection and may report out a bill based on that evaluation to any regular or special
+27 session of the Legislature.
+28 Sec. 3. 24-A MRSA §3964 is enacted to read:
+29 §3964. Funding based on premium assessment
+30 1. Calculation of premium assessment. No later than March 1, 2028 and annually
+31 thereafter, the superintendent shall calculate, but not assess, the amount that would be
+32 payable if all insurers that provide medical insurance on a fully insured basis paid a 1.5%
+33 assessment on premiums for the preceding calendar year. As soon as practicable, the
+34 superintendent shall notify the association and the State Controller of the amount of the
+35 premium assessment calculated pursuant to this subsection.
+36 2. Maine Guaranteed Access Reinsurance Sustainability Fund. The Maine
+37 Guaranteed Access Reinsurance Sustainability Fund is established as a nonlapsing Other
+38 Special Revenue Funds account administered by the superintendent. The fund must receive
+39 money transferred in accordance with subsection 3 and may receive additional money from
+40 any legislative appropriation, allocation or transfer from any public or private source. Upon
+41 receipt of a transfer by the State Controller pursuant to subsection 3, the superintendent
+42 shall immediately remit the funds to the association.
+Page 1 - 133LR0368(01)
+
+1 3. Transfer of funds. No later than July 1, 2028 and annually thereafter, the State
+2 Controller shall transfer funds from the unappropriated surplus of the General Fund to the
+3 Maine Guaranteed Access Reinsurance Sustainability Fund in an amount equal to the
+4 premium assessment calculated by the superintendent under subsection 1.
+5 4. Use of funds. The association shall use the funds remitted by the superintendent
+6 pursuant to this section to operate a reinsurance program as required by this chapter.
+7 SUMMARY
+88 This bill requires the Maine Guaranteed Access Reinsurance Association to submit its
+99 annual review of solvency to the joint standing committee of the Legislature having
+1100 jurisdiction over health insurance matters as part of its annual report and also requires the
+1111 Superintendent of Insurance to notify the committee if the superintendent determines that
+1122 the funds of the association are insufficient to support reinsurance.
+13 Beginning March 15, 2028 and annually thereafter, the bill directs the association to
+14 include in its annual report the recommendations of the association's board of directors
+15 related to whether to continue, modify or eliminate the assessment authorized under current
+16 law or whether additional statutory changes are necessary to support the need for
+17 reinsurance. After conducting an evaluation of the recommendations, the joint standing
+18 committee may report out a bill based on that evaluation to any regular or special session
+19 of the Legislature.
+20 The bill also directs the Superintendent of Insurance to calculate, by March 1, 2028
+21 and annually thereafter, the amount that would be payable if all insurers that provide
+22 medical insurance on a fully insured basis paid a 1.5% assessment on premiums for the
+23 preceding calendar year. The bill requires that the State provide funding in that amount to
+24 the association on an annual basis beginning July 1, 2028.
+Page 2 - 133LR0368(01)

@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - LD 18 HP 11
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 18
+H.P. 11 House of Representatives, January 5, 2027
+An Act to Update the Laws Regarding the Voting Location of a
+Resident of an Unorganized Township
+Reference to the Committee on Governance and Elections suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative MCINTYRE of Lowell.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 21-A MRSA §156, sub-§1, as amended by PL 2005, c. 568, §7, is further
+3 amended to read:
+4 1. Registration and enrollment. A township resident who lives in a township for
+5 which the county commissioners have not established a voting place as provided in section
+6 632 may register and enroll in any municipality within the applicant's representative district
+7 or, if the applicant lives in a portion of a township not easily accessible to a municipality
+8 within the representative district, the township resident may register and enroll in a more
+9 convenient municipality within or outside the county. The township resident may register
+10 and enroll on election day. The registrar shall designate the applicant as a township voter
+11 with the letter "T" in the central voter registration system and on the incoming voting list.
+12 Sec. 2. 21-A MRSA §156, sub-§2, as amended by PL 2011, c. 534, §10, is further
+13 amended to read:
+14 2. Voting. The township voter may vote in the town in which the voter is registered
+15 in any election for offices of or questions concerning the unorganized territory in which the
+16 voter resides. The voter may not vote at a municipal election or on a liquor option question.
+17 If the voter registers in a town outside the voter's state representative district, state
+18 senatorial district, county or county commissioner district, the voter may vote for the
+19 offices of Representative to the Legislature, State Senator or any county office by using a
+20 ballot provided under section 606‑A.
+21 SUMMARY
+2222 This bill removes the ability of a township resident to register and enroll in a
+2233 municipality located outside that person's county.
+Page 1 - 133LR0482(01)

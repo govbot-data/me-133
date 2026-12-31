@@ -1,0 +1,56 @@
+Title: 
+Official Title: 
+Source: versions - LD 35 HP 28
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 35
+H.P. 28 House of Representatives, January 5, 2027
+An Act to Allow Private Employers to Establish an Employment
+Preference Policy for Military Spouses
+Reference to the Committee on Labor suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative FREDETTE of Newport.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 26 MRSA c. 7, sub-c. 11, headnote is amended to read:
+3 SUBCHAPTER 11
+4 VETERAN PREFERENCE AND MILITARY SPOUSE PREFERENCE
+5 Sec. 2. 26 MRSA §876, first ¶, as enacted by PL 2013, c. 576, §4, is amended to
+6 read:
+7 This subchapter may be known and cited as "the Voluntary Veteran Preference and
+8 Military Spouse Preference Employment Policy Act."
+9 Sec. 3. 26 MRSA §877, sub-§1-A is enacted to read:
+10 1-A. Eligible service member. "Eligible service member" means a person who is
+11 serving on active duty in the United States Armed Forces, including the Reserves of the
+12 United States Armed Forces and the National Guard.
+13 Sec. 4. 26 MRSA §877, sub-§1-B is enacted to read:
+14 1-B. Military spouse preference employment policy. "Military spouse preference
+15 employment policy" means a private employer's preference for hiring, promoting or
+16 retaining the spouse of an eligible service member over another qualified applicant or
+17 employee.
+18 Sec. 5. 26 MRSA §878-A is enacted to read:
+19 §878-A. Military spouse preference employment policy
+20 A private employer may have a military spouse preference employment policy. The
+21 policy must be in writing and must be applied uniformly to employment decisions
+22 regarding hiring, promotion or retention during a reduction in workforce. A private
+23 employer may require that the spouse of an eligible service member submit proof of the
+24 eligible service member's service to be eligible for the preference.
+25 SUMMARY
+2266 This bill allows a private employer to have a preference policy for hiring, promoting
+2277 or retaining the spouse of an eligible service member over another qualified applicant or
+2288 employee. Under the bill, "eligible service member" is defined as a person who is serving
+2299 on active duty in the United States Armed Forces, including the Reserves of the United
+3300 States Armed Forces and the National Guard. The bill requires that the policy must be in
+3311 writing and applied uniformly to certain employment decisions. The bill allows a private
+3322 employer to require that the spouse of an eligible service member submit proof of the
+3333 eligible service member's service to be eligible for the preference.
+Page 1 - 133LR0066(01)

@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - LD 33 HP 26
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+133rd MAINE LEGISLATURE
+FIRST REGULAR SESSION-2027
+Legislative Document No. 33
+H.P. 26 House of Representatives, January 5, 2027
+An Act to Increase the Property Tax Fairness Credit
+Reference to the Committee on Taxation suggested and ordered printed.
+ROBERT B. HUNT
+Clerk
+Presented by Representative BRIDGEO of Augusta.
+Printed on recycled paper
+
+1 Be it enacted by the People of the State of Maine as follows:
+2 Sec. 1. 36 MRSA §5219-KK, sub-§2-D, as amended by PL 2025, c. 650, Pt.
+3 CCCC, §1, is further amended to read:
+4 2-D. Credit in 2022 and after. For tax years beginning on or after January 1, 2022,
+5 a resident individual is allowed a credit against the taxes imposed under this Part equal to
+6 the amount by which the benefit base for the resident individual exceeds 4% of the resident
+7 individual's income. For tax years beginning on or after January 1, 2022 and before January
+8 1, 2026, the credit may not exceed $1,000 for resident individuals under 65 years of age as
+9 of the last day of the taxable year. For tax years beginning on or after January 1, 2026 and
+10 before January 1, 2028, the credit may not exceed $1,500 for resident individuals under 65
+11 years of age as of the last day of the taxable year. For tax years beginning on or after
+12 January 1, 2028, the credit may not exceed $2,000 for resident individuals under 65 years
+13 of age as of the last day of the taxable year. For tax years beginning before January 1,
+14 2024, the credit may not exceed $1,500 for resident individuals 65 years of age and older
+15 as of the last day of the taxable year. For tax years beginning on or after January 1, 2024
+16 and before January 1, 2028, for resident individuals 65 years of age and older, the credit
+17 may not exceed $2,000. For tax years beginning on or after January 1, 2028, for resident
+18 individuals 65 years of age and older, the credit may not exceed $2,500. In the case of
+19 married individuals filing a joint return, only one spouse is required to be 65 years of age
+20 or older to qualify for the $1,500 or, $2,000 or $2,500 credit limitation. Married taxpayers
+21 filing separate returns do not qualify for the credit under this section.
+22 SUMMARY
+2233 This bill increases for tax years beginning on or after January 1, 2028 the amount of
+2244 the property tax fairness credit for individuals under 65 years of age from $1,500 to $2,000
+2255 and for individuals 65 years of age and older from $2,000 to $2,500.
+Page 1 - 133LR0126(01)
