@@ -75,6 +75,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T12:34:45.588201Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "me:2027-01-01-me-settings"
   }
 }

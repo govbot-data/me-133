@@ -99,6 +99,7 @@
   "_processing": {
     "text_extraction_latest_update": "2026-12-31T12:35:47.482653Z",
     "text_extraction_from_logs_update": "",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "me:2027-01-01-me-settings"
   }
 }
